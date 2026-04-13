@@ -1,0 +1,6 @@
+[submodule "app"]
+	path = app
+	url = https://github.com/KKogaa/expenses-tracker-app.git
+[submodule "api"]
+	path = api
+	url = https://github.com/KKogaa/expenses-tracker-api.git
